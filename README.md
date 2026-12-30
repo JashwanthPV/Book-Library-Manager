@@ -1,6 +1,6 @@
 # Leaf & Spine — Book Library Manager
 
-Day 03 of building and shipping one project every day. A small library manager demonstrating React, Spring Boot microservices, and service-to-service communication.
+A small library manager demonstrating React, Spring Boot microservices, and service-to-service communication.
 
 ## Stack
 
