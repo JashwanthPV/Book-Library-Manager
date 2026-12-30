@@ -1,0 +1,3 @@
+package com.booklibrary.bookservice;
+import com.booklibrary.bookservice.book.*;import org.springframework.boot.*;import org.springframework.boot.autoconfigure.SpringBootApplication;import org.springframework.context.annotation.Bean;import java.util.List;
+@SpringBootApplication public class BookServiceApplication{public static void main(String[] args){SpringApplication.run(BookServiceApplication.class,args);}@Bean CommandLineRunner seed(BookRepository repo){return args->{if(repo.count()==0)repo.saveAll(List.of(new Book("The Pragmatic Programmer","Andrew Hunt","9780135957059"),new Book("Clean Code","Robert C. Martin","9780132350884"),new Book("Atomic Habits","James Clear","9780735211292")));};}}
